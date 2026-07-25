@@ -4,8 +4,8 @@ export default function Experience() {
   return (
     <section id="experience" className="section section--muted">
       <div className="section__header" data-reveal>
-        <span className="section__index">§ 04</span>
-        <h2>Record of Employment</h2>
+        <span className="section__index">§ 03</span>
+        <h2>Education & Learning</h2>
       </div>
 
       <ol className="timeline">

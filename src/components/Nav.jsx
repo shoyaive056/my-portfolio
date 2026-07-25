@@ -5,8 +5,7 @@ const sections = [
   { id: 'hero', label: 'Profile' },
   { id: 'about', label: 'About' },
   { id: 'skills', label: 'Skills' },
-  { id: 'projects', label: 'Case Files' },
-  { id: 'experience', label: 'Record' },
+  { id: 'experience', label: 'Education' },
   { id: 'contact', label: 'Contact' },
 ]
 
@@ -21,7 +20,7 @@ export default function Nav() {
   return (
     <nav className="tab-nav" aria-label="Section navigation">
       
-      {/* FIXED */}
+      
       <a
         className="tab-nav__brand"
         href="#hero"
@@ -36,8 +35,6 @@ export default function Nav() {
       <ul>
         {sections.map((s) => (
           <li key={s.id}>
-            
-            {/* FIXED */}
             <a
               href={`#${s.id}`}
               onClick={(e) => handleClick(e, s.id)}
@@ -46,7 +43,6 @@ export default function Nav() {
               <span className="tab-nav__mark" aria-hidden="true" />
               {s.label}
             </a>
-
           </li>
         ))}
       </ul>

@@ -4,6 +4,7 @@ export default function Hero() {
   return (
     <section id="hero" className="hero">
       <div className="hero__inner">
+        
         <p className="eyebrow" data-reveal>
           Personnel File — Engineering Division
         </p>

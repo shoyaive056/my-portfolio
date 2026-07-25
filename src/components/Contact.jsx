@@ -4,7 +4,7 @@ export default function Contact() {
   return (
     <section id="contact" className="section section--contact">
       <div className="section__header" data-reveal>
-        <span className="section__index">§ 05</span>
+        <span className="section__index">§ 04</span>
         <h2>{contact.heading}</h2>
       </div>
 
@@ -13,6 +13,7 @@ export default function Contact() {
         <a className="contact__email" href={`mailto:${profile.email}`}>
           {profile.email}
         </a>
+        <p className="contact__phone">{profile.phone}</p>
         <div className="contact__socials">
           {profile.socials.map((s) => (
             <a key={s.label} href={s.url} target="_blank" rel="noreferrer">

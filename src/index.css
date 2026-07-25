@@ -582,3 +582,9 @@ main {
   margin-bottom: 1.75rem;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
 }
+.contact__phone {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: -0.75rem 0 1.5rem;
+}
