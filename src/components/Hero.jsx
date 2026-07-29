@@ -4,7 +4,12 @@ export default function Hero() {
   return (
     <section id="hero" className="hero">
       <div className="hero__inner">
-        
+        <img
+          src="/profile.jpg"
+          alt={profile.name}
+          className="hero__photo"
+          data-reveal
+        />
         <p className="eyebrow" data-reveal>
           Personnel File — Engineering Division
         </p>
