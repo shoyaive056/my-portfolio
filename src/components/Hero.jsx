@@ -5,7 +5,7 @@ export default function Hero() {
     <section id="hero" className="hero">
       <div className="hero__inner">
         <img
-          src="/profile.jpg"
+          src={`${import.meta.env.BASE_URL}profile.jpg`}
           alt={profile.name}
           className="hero__photo"
           data-reveal
